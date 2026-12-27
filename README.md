@@ -1,8 +1,14 @@
 # Zapytaj Poznań
 
-Projekt na hackathon **Fabryka PIAST AI** (Politechnika Poznańska, 19–20.12.2026), temat „AI for safer city”. Koniec prac: 20.12 o 14:00. Ocenia jury z Urzędu Miasta Poznania, szpitala WCMC i PCSS na podstawie ok. 5-minutowego pitchu i demo. Kodu nie zbierają.
+**Fabryka PIAST AI · AI for safer city · Politechnika Poznańska · 19–20 grudnia 2026**
 
-Zespół świadomie nie buduje działającej aplikacji. Dopracowuje pomysł, pitch i **zmockowane demo wizualne**.
+![Analiza przejazdu rowerowego przy rondzie Śródka z mapą i zestawieniem źródeł](docs/srodka.png)
+
+Czy warto spowolnić auta przed przejazdem rowerowym przy rondzie Śródka? W tym przykładzie aplikacja proponuje najpierw zmierzyć prędkość na dojeździe. Obok wniosku pokazuje mapę, dostępne dane i braki w pomiarach.
+
+Zespół przygotował dwie wersje demonstracji. [Makieta](demo_v6/) działa w przeglądarce i korzysta z reguł. [Aplikacja](app/README.md) łączy dane GUS z modelami PCSS. Symulowane odpowiedzi mieszkańców nie są wynikami konsultacji społecznych. W scenariuszu wykorzystano syntetyczne notatki SOR.
+
+[Założenia i ograniczenia](KONCEPCJA.md) · [Repozytorium zespołu](https://github.com/PTQ-22/zapytaj-poznan)
 
 ## Od czego zacząć
 
